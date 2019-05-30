@@ -11,3 +11,5 @@ Here's a list of things.
 * Three
 
 This is a link to another place: [This is a link](https://www.v2c.org.uk)
+
+This is a link to another page on the wiki right here.
